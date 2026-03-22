@@ -13,7 +13,7 @@ I create "Fridge Combo Standard" web tools: One tool, one action. Simple is best
 ---
 
 ### 🚀 My Tools
-- 🧊 **[Fridge Combo](https://afrorakda.github.io/fridge-combo/)** - Find perfect recipes from your fridge.
+- 🧊 **[Fridge Combo](https://afrorakda.github.io/Fridge-Combo/)** - Find perfect recipes from your fridge.
 - 🧹 **[Smart Text Cleaner](https://afrorakda.github.io/smart-text-cleaner/)** - Clean and format text instantly.
 - 🔗 **[Pure Link](https://afrorakda.github.io/pure-link/)** - Strip tracking parameters from URLs.
 - 📱 **[Quick QR](https://afrorakda.github.io/quick-qr/)** - Generate QR codes on the fly.
