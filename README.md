@@ -1,32 +1,19 @@
-# Hi, I'm afrorakda 👋
+# afrorakda | Simple Web Tools
+Minimalist, 1-action web tools for your daily life. No login, no tracking, browser-only.
 
-A 63-year-old minimalist developer living in Malaysia.  
-I create "Fridge Combo Standard" web tools: One tool, one action. Simple is best.
-
----
-
-### 🛠 My Philosophy: Fridge Combo Standard
-* **Minimalist UI**: White background, black buttons, 15px rounded corners.
-* **Privacy First**: No login, No tracking, No ads.
-* **Lightweight**: Blazing fast on any device, from low-spec PCs to smartphones.
+| | | |
+| :---: | :---: | :---: |
+| [![Fridge Combo](image_1.png)](https://afrorakda.github.io/fridge-combo/) <br> **Fridge Combo** | [![Smart Trimmer](image_4.png)](https://afrorakda.github.io/smart-trimmer/) <br> **Smart Trimmer** | [![Smart Joiner](image_5.png)](https://afrorakda.github.io/smart-joiner/) <br> **Smart Joiner** |
+| [![Smart Divider](image_6.png)](https://afrorakda.github.io/smart-divider/) <br> **Smart Divider** | [![Clear Pass](image_7.png)](https://afrorakda.github.io/clear-pass/) <br> **Clear Pass** | [![Simple Counter](image_11.png)](https://afrorakda.github.io/simple-counter/) <br> **Simple Counter** |
+| [![Simple Memo](image_13.png)](https://afrorakda.github.io/simple-memo/) <br> **Simple Memo** | [![Text Cleaner](image_14.png)](https://afrorakda.github.io/smart-text-cleaner/) <br> **Text Cleaner** | [![Eye Opener](image_15.png)](https://afrorakda.github.io/eye-opener/) <br> **Eye Opener** |
+| [![True Cost](image_16.png)](https://afrorakda.github.io/true-cost/) <br> **True Cost** | | |
 
 ---
+### 🛠 Fridge Combo Standard
+- **1 Tool, 1 Action**: Simple is best.
+- **Privacy Focused**: No login / No tracking / No ads.
+- **Lightweight**: Fast performance on any device.
 
-### 🚀 My Tools
-- 🧊 **[Fridge Combo](https://afrorakda.github.io/Fridge-Combo/)** - Find perfect recipes from your fridge.
-- 🧹 **[Smart Text Cleaner](https://afrorakda.github.io/smart-text-cleaner/)** - Clean and format text instantly.
-- 🔗 **[Pure Link](https://afrorakda.github.io/pure-link/)** - Strip tracking parameters from URLs.
-- 📱 **[Quick QR](https://afrorakda.github.io/quick-qr/)** - Generate QR codes on the fly.
-- 🔢 **[Simple Counter](https://afrorakda.github.io/simple-counter/)** - A distraction-free tap counter.
-- ⚖️ **[Unit Price Calc](https://afrorakda.github.io/unit-price-calc/)** - Compare value for money in seconds.
-- 🌡️ **[Metric Flip](https://afrorakda.github.io/metric-flip/)** - Instant metric to US/UK unit conversion.
-- 🔠 **[Letter Flip](https://afrorakda.github.io/letter-flip/)** - Flip text case effortlessly.
+[Visit Tool HUB](./HUB/) for detailed descriptions.
 
----
-
-### 📫 Connect with me
-- **Ko-fi**: [Support my work](https://ko-fi.com/afrorakda)
-- **Location**: Based in Malaysia 🇲🇾
-
----
-*All tools are browser-only and respect your privacy. No server, no data collection.*
+afrorakda © 2026
